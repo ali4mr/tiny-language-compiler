@@ -1,0 +1,25 @@
+int sum(int a, int b)
+{
+    int x;
+    x := a + b;
+    return x;
+}
+
+int main()
+{
+    int a, b, y;
+    read a;
+    read b;
+    y := sum(a,b);
+    if y > 10 then
+        write "big";
+    elseif y = 10 then
+        write endl;
+    else
+        write y;
+    end
+    repeat
+        y := y - 1;
+    until y = 0
+    return y;
+}
